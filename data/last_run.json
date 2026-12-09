@@ -1,11 +1,11 @@
 {
   "version": "2.4",
-  "collected_on": "2026-12-08",
+  "collected_on": "2026-12-09",
   "official_units": 283,
   "collected_units": 283,
   "missing_units": 0,
   "coverage_ratio": 1.0,
-  "models": 107,
+  "models": 110,
   "model_errors": 0,
   "detail_links": 283,
   "records_processed": 283,
